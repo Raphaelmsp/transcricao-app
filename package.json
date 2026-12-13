@@ -1,0 +1,30 @@
+{
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "next": "15.5.29",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "15.5.29",
+    "typescript": "^5.8.0",
+    "@eslint/eslintrc": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "name": "transcricao-app",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "lint": "eslint .",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "version": "0.1.0"
+}
