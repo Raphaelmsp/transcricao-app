@@ -9,7 +9,7 @@ usando o modelo [Whisper](https://github.com/openai/whisper) através de
 - 💸 **Sem custos e sem chaves API** — não é preciso nenhuma conta nem chave.
 - 🌍 Idiomas: deteção automática, português, inglês e espanhol (o Whisper suporta muitos mais).
 - 📝 Resultado editável, com timestamps por segmento.
-- ⬇️ Exportação para `.txt`, `.srt` e `.vtt` (legendas).
+- ⬇️ Exportação para Word (`.docx`, com timestamps), `.txt`, `.srt` e `.vtt` (legendas).
 - 🎚️ Modelos à escolha: Tiny (rápido), Base (recomendado) e Small (melhor qualidade).
 
 ## Como funciona
@@ -121,6 +121,7 @@ lib/
   audio.ts          Descodificação e resample para 16 kHz mono (Web Audio API)
   transcribe.worker.ts  Web Worker com o Whisper (Transformers.js)
   format.ts         Formatação e exportação .txt/.srt/.vtt
+  docx.ts           Exportação para Word (.docx)
   types.ts          Tipos e lista de modelos
 ```
 

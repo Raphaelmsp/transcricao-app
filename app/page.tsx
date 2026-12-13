@@ -11,6 +11,7 @@ import {
   segmentsToSrt,
   segmentsToVtt,
 } from "@/lib/format";
+import { downloadDocx } from "@/lib/docx";
 import { MODELS, type Language, type ModelId, type Segment, type WorkerResponse } from "@/lib/types";
 
 type Phase = "idle" | "decoding" | "downloading" | "transcribing" | "done" | "error";
@@ -349,6 +350,16 @@ export default function Home() {
           <div className="actions">
             <button onClick={() => void copyText()} disabled={!text}>
               {copied ? "✅ Copiado!" : "Copiar texto"}
+            </button>
+            <button
+              onClick={() =>
+                void downloadDocx(name, file?.name ?? name, text, segments).catch(() =>
+                  setError("Não foi possível gerar o documento Word. Tenta novamente."),
+                )
+              }
+              disabled={!text}
+            >
+              Descarregar Word (.docx)
             </button>
             <button onClick={() => downloadText(`${name}.txt`, text)} disabled={!text}>
               Descarregar .txt
